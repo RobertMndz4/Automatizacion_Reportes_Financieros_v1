@@ -1,4 +1,4 @@
-# Automated Financial Reporting System
+# Reportes Financieros Automatizados
 
 Automatización de informes de ejecución presupuestaria con Python, Pandas, Excel y Word. Proyecto de portafolio orientado a Finanzas Corporativas y Business Intelligence.
 
